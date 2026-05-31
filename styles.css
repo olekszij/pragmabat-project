@@ -153,7 +153,7 @@ nav {
 
 .big-title {
   font-family: 'Manrope', sans-serif;
-  font-size: clamp(54px, 7vw, 108px);
+  font-size: clamp(50px, 6vw, 88px);
   line-height: .92;
   color: #1C1C18;
   letter-spacing: 0;
@@ -675,7 +675,7 @@ nav {
   }
 
   .big-title {
-    font-size: clamp(72px, 6.2vw, 112px);
+    font-size: clamp(58px, 5.1vw, 88px);
     margin-bottom: 24px;
     max-width: 900px;
   }
