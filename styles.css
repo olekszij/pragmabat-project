@@ -139,6 +139,7 @@ nav {
 .hero-left {
   display: flex;
   flex-direction: column;
+  min-width: 0;
   padding: 34px 0 0;
 }
 
@@ -159,7 +160,8 @@ nav {
   letter-spacing: 0;
   margin-bottom: 22px;
   font-weight: 700;
-  max-width: 880px;
+  max-width: min(100%, 760px);
+  overflow-wrap: break-word;
 }
 
 .big-title em {
@@ -677,7 +679,7 @@ nav {
   .big-title {
     font-size: clamp(58px, 5.1vw, 88px);
     margin-bottom: 24px;
-    max-width: 900px;
+    max-width: min(100%, 760px);
   }
 
   .hero-lead {
