@@ -4,6 +4,26 @@ const quoteForm = document.querySelector('#devis-form');
 const menuToggle = document.querySelector('.menu-toggle');
 const mobileMenu = document.querySelector('#mobile-menu');
 
+const getOpenMenuHeight = () => {
+  if (!mobileMenu?.classList.contains('is-open')) {
+    return 0;
+  }
+
+  const styles = window.getComputedStyle(mobileMenu);
+  return mobileMenu.getBoundingClientRect().height + (Number.parseFloat(styles.marginTop) || 0);
+};
+
+const scrollToTarget = (target, hash) => {
+  const targetTop = target.getBoundingClientRect().top + window.pageYOffset - getOpenMenuHeight();
+
+  closeMobileMenu();
+  window.scrollTo({ top: Math.max(targetTop, 0), behavior: 'smooth' });
+
+  if (hash) {
+    window.history.pushState(null, '', hash);
+  }
+};
+
 const closeMobileMenu = () => {
   menuToggle?.classList.remove('is-open');
   mobileMenu?.classList.remove('is-open');
@@ -12,9 +32,11 @@ const closeMobileMenu = () => {
 
 actionButtons.forEach((button) => {
   button.addEventListener('click', () => {
-    closeMobileMenu();
-    document.querySelector('#contact')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    window.history.pushState(null, '', '#contact');
+    const target = document.querySelector('#contact');
+
+    if (target) {
+      scrollToTarget(target, '#contact');
+    }
   });
 });
 
@@ -34,9 +56,7 @@ navLinks.forEach((link) => {
     }
 
     event.preventDefault();
-    closeMobileMenu();
-    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    window.history.pushState(null, '', link.getAttribute('href'));
+    scrollToTarget(target, link.getAttribute('href'));
   });
 });
 

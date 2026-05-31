@@ -8,7 +8,6 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 88px;
 }
 
 body {
@@ -654,7 +653,10 @@ nav {
     gap: clamp(24px, 2.4vw, 44px);
   }
 
-  .nav-mid a,
+  .nav-mid a {
+    font-size: 15px;
+  }
+
   .nav-right {
     font-size: 13px;
   }
