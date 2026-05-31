@@ -50,7 +50,8 @@ nav {
   text-transform: uppercase;
   color: #1C1C18;
   padding-bottom: 0;
-  cursor: default;
+  text-decoration: none;
+  cursor: pointer;
 }
 
 .logo-mark {
@@ -139,8 +140,9 @@ nav {
 .hero-left {
   display: flex;
   flex-direction: column;
+  justify-content: center;
   min-width: 0;
-  padding: 34px 0 0;
+  padding: 0;
 }
 
 .hero-kicker {
@@ -154,14 +156,17 @@ nav {
 
 .big-title {
   font-family: 'Manrope', sans-serif;
-  font-size: clamp(50px, 6vw, 88px);
-  line-height: .92;
+  font-size: clamp(42px, 4.5vw, 64px);
+  line-height: 1.02;
   color: #1C1C18;
   letter-spacing: 0;
   margin-bottom: 22px;
   font-weight: 700;
-  max-width: min(100%, 760px);
-  overflow-wrap: break-word;
+  max-width: min(100%, 680px);
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: none;
+  text-wrap: balance;
 }
 
 .big-title em {
@@ -673,13 +678,14 @@ nav {
   .hero-left {
     display: flex;
     flex-direction: column;
-    padding-top: clamp(14px, 1.8vw, 32px);
+    justify-content: center;
+    padding-top: 0;
   }
 
   .big-title {
-    font-size: clamp(58px, 5.1vw, 88px);
+    font-size: clamp(48px, 4vw, 64px);
     margin-bottom: 24px;
-    max-width: min(100%, 760px);
+    max-width: min(100%, 680px);
   }
 
   .hero-lead {
@@ -820,7 +826,7 @@ nav {
   }
 
   .big-title {
-    font-size: clamp(46px, 9vw, 72px);
+    font-size: clamp(42px, 8vw, 60px);
     margin-bottom: 20px;
   }
 
@@ -1010,11 +1016,12 @@ nav {
   }
 
   .big-title {
-    font-size: clamp(38px, 12vw, 54px);
+    font-size: clamp(36px, 10vw, 48px);
     margin-bottom: 22px;
   }
 
   .hero-left {
+    justify-content: flex-start;
     padding-top: 20px;
   }
 
