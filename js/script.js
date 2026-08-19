@@ -82,3 +82,71 @@ quoteForm?.addEventListener('submit', (event) => {
 
   window.location.href = `mailto:pragmabat@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 });
+
+// Custom Select implementation
+document.addEventListener('DOMContentLoaded', () => {
+  const selects = document.querySelectorAll('.quote-form select');
+  
+  selects.forEach(select => {
+    // Hide original select
+    select.style.display = 'none';
+    
+    // Create wrapper
+    const wrapper = document.createElement('div');
+    wrapper.className = 'custom-select-wrapper';
+    select.parentNode.insertBefore(wrapper, select);
+    wrapper.appendChild(select);
+    
+    // Create custom display
+    const display = document.createElement('div');
+    display.className = 'custom-select-display';
+    display.textContent = select.options[select.selectedIndex].text;
+    wrapper.appendChild(display);
+    
+    // Create custom options list
+    const optionsList = document.createElement('div');
+    optionsList.className = 'custom-select-options';
+    
+    Array.from(select.options).forEach((option, index) => {
+      const optionItem = document.createElement('div');
+      optionItem.className = 'custom-select-option';
+      if (index === select.selectedIndex) optionItem.classList.add('selected');
+      optionItem.textContent = option.text;
+      
+      optionItem.addEventListener('click', (e) => {
+        e.stopPropagation();
+        // Update original select
+        select.selectedIndex = index;
+        // Trigger change event on original select just in case
+        select.dispatchEvent(new Event('change'));
+        // Update display
+        display.textContent = option.text;
+        // Update selected class
+        optionsList.querySelectorAll('.custom-select-option').forEach(el => el.classList.remove('selected'));
+        optionItem.classList.add('selected');
+        // Close dropdown
+        wrapper.classList.remove('open');
+      });
+      
+      optionsList.appendChild(optionItem);
+    });
+    
+    wrapper.appendChild(optionsList);
+    
+    // Toggle dropdown
+    display.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      // Close other open selects
+      document.querySelectorAll('.custom-select-wrapper.open').forEach(w => {
+        if (w !== wrapper) w.classList.remove('open');
+      });
+      wrapper.classList.toggle('open');
+    });
+    
+    // Close on outside click
+    document.addEventListener('click', () => {
+      wrapper.classList.remove('open');
+    });
+  });
+});

@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>PragmaBAT - Rénovation intérieure</title>
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
     <div class="wrap">
@@ -31,12 +31,16 @@
             <span></span>
             <span></span>
           </button>
-          <div class="nav-mid" id="mobile-menu">
+                    <div class="nav-mid" id="mobile-menu">
             <a href="#prestations">Prestations</a>
-            <a href="#garanties">Garanties</a>
+            <a href="#expertise">Notre expertise</a>
+            <a href="#processus">Processus</a>
             <a href="#realisations">Réalisations</a>
-            <a href="#contact">Contact</a>
+            <a href="#avis">Avis clients</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contact" class="mobile-only-link">Contact</a>
           </div>
+          <a href="#contact" class="nav-right header-cta">Demander un devis</a>
         </nav>
 
         <main class="hero">
@@ -96,8 +100,16 @@
               </p>
             </div>
           </div>
+        </section>
 
-          <div class="service-cards" id="garanties">
+        <section class="content-section" id="expertise">
+          <div class="section-kicker">Notre expertise</div>
+          <div class="projects-head">
+            <h2>Ce que nous vous apportons.</h2>
+            <p>Notre savoir-faire repose sur trois piliers fondamentaux pour vous garantir un résultat à la hauteur de vos attentes.</p>
+          </div>
+          
+          <div class="service-cards">
             <article class="service-card">
               <img
                 src="assets/renovation-interieur-beau.webp"
@@ -137,6 +149,41 @@
           </div>
         </section>
 
+                <section class="content-section" id="processus">
+          <div class="section-kicker">Notre approche</div>
+          <div class="section-grid" style="margin-bottom: 48px;">
+            <div>
+              <h2>Comment se déroule votre projet&nbsp;?</h2>
+            </div>
+            <div class="section-copy">
+              <p>Nous avons mis en place une méthode éprouvée pour vous garantir un chantier sans stress. De la première visite à la réception des travaux, vous êtes accompagné à chaque étape avec une communication transparente.</p>
+            </div>
+          </div>
+          
+          <div class="process-steps">
+            <div class="process-step">
+              <div class="step-num">01</div>
+              <h3>Visite & Devis</h3>
+              <p>Nous nous déplaçons sur place pour évaluer vos besoins, prendre les mesures et vous proposer un devis détaillé et gratuit sous 48h.</p>
+            </div>
+            <div class="process-step">
+              <div class="step-num">02</div>
+              <h3>Préparation</h3>
+              <p>Validation des plans, choix des matériaux de qualité et planification rigoureuse des interventions des différents corps de métier.</p>
+            </div>
+            <div class="process-step">
+              <div class="step-num">03</div>
+              <h3>Chantier</h3>
+              <p>Réalisation des travaux avec des points d'avancement réguliers. Notre conducteur de travaux coordonne l'ensemble pour respecter les délais.</p>
+            </div>
+            <div class="process-step">
+              <div class="step-num">04</div>
+              <h3>Réception</h3>
+              <p>Vérification minutieuse des finitions, remise des clés et déclenchement de vos garanties décennales pour une tranquillité absolue.</p>
+            </div>
+          </div>
+        </section>
+
         <section class="content-section stats-section">
           <div class="stat-item">
             <strong>2009</strong>
@@ -167,7 +214,8 @@
           </div>
 
           <div class="project-list">
-            <article>
+            <a href="projets/projet-pose-des-fenetres.html" class="project-link">
+              <article>
               <img
                 src="assets/pose-fenetres.webp"
                 alt="Pose de fenêtres bois-alu triple vitrage"
@@ -175,7 +223,9 @@
               <h3>Pose des fenêtres</h3>
               <p>Bois-alu triple vitrage anti-effraction.</p>
             </article>
-            <article>
+            </a>
+            <a href="projets/projet-isolation-par-la-ouate.html" class="project-link">
+              <article>
               <img
                 src="assets/isolation-ouate.webp"
                 alt="Isolation par la ouate de cellulose"
@@ -183,7 +233,9 @@
               <h3>Isolation par la ouate</h3>
               <p>Cellulose en insufflation pour l'isolation thermique.</p>
             </article>
-            <article>
+            </a>
+            <a href="projets/projet-chaudiere-bois-manuelle.html" class="project-link">
+              <article>
               <img
                 src="assets/chaudiere-bois.webp"
                 alt="Chaudière bois manuelle installée"
@@ -191,7 +243,9 @@
               <h3>Chaudière bois manuelle</h3>
               <p>Fourniture et installation d'équipements de chauffage.</p>
             </article>
-            <article>
+            </a>
+            <a href="projets/projet-mur-chauffant.html" class="project-link">
+              <article>
               <img
                 src="assets/mur-chauffant.webp"
                 alt="Mur chauffant à eau chaude"
@@ -199,7 +253,9 @@
               <h3>Mur chauffant</h3>
               <p>Système à eau chaude intégré au projet de rénovation.</p>
             </article>
-            <article>
+            </a>
+            <a href="projets/projet-cuisine-renovee.html" class="project-link">
+              <article>
               <img
                 src="assets/realisation-cuisine.webp"
                 alt="Montage de mobilier de cuisine pendant une rénovation"
@@ -207,7 +263,9 @@
               <h3>Cuisine rénovée</h3>
               <p>Agencement, réseaux techniques et finitions sur mesure.</p>
             </article>
-            <article>
+            </a>
+            <a href="projets/projet-salle-de-bain-complete.html" class="project-link">
+              <article>
               <img
                 src="assets/realisation-salle-de-bain.webp"
                 alt="Salle de bain rénovée avec douche et vasque"
@@ -215,7 +273,8 @@
               <h3>Salle de bain complète</h3>
               <p>Plomberie, étanchéité, carrelage et équipements sanitaires.</p>
             </article>
-            <article>
+            </a>
+<article>
               <img
                 src="assets/realisation-electricite.webp"
                 alt="Travaux d'électricité et réseaux"
@@ -225,7 +284,8 @@
                 Remise à niveau technique, tableaux et points d'alimentation.
               </p>
             </article>
-            <article>
+            <a href="projets/projet-finitions-interieures.html" class="project-link">
+              <article>
               <img
                 src="assets/realisation-finitions.webp"
                 alt="Intérieur lumineux après rénovation"
@@ -233,13 +293,112 @@
               <h3>Finitions intérieures</h3>
               <p>Peinture, sols, ajustements et détails de fin de chantier.</p>
             </article>
+            </a>
           </div>
+        </section>
+
+                <section class="content-section" id="avis">
+          <div class="section-kicker">Témoignages</div>
+          <div class="projects-head">
+            <h2>Ce que nos clients disent de nous.</h2>
+            <p>La satisfaction de nos clients est notre meilleure publicité. Découvrez leurs retours sur nos derniers chantiers.</p>
+          </div>
+          
+          <div class="testimonials">
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p class="review-text">"Excellente prestation pour la rénovation complète de notre appartement de 60m². Les délais ont été respectés et les finitions sont impeccables. Une équipe très professionnelle et à l'écoute."</p>
+              <div class="author-name">Marie L. — Paris 11</div>
+            </div>
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p class="review-text">"PragmaBAT a refait toute l'électricité et la plomberie de ma maison, ainsi que la création d'une nouvelle salle de bain. Chantier propre, communication fluide, je recommande sans hésiter."</p>
+              <div class="author-name">Thomas D. — Montreuil</div>
+            </div>
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p class="review-text">"Nous avions besoin d'isoler nos murs et de refaire les peintures. Le devis était clair, sans surprise, et les ouvriers très discrets et efficaces. Un grand merci pour ce travail de qualité."</p>
+              <div class="author-name">Sophie & Julien — Bagnolet</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="content-section" id="faq">
+          <div class="section-kicker">Vos questions</div>
+          <div class="projects-head">
+            <h2>Foire aux questions.</h2>
+          </div>
+          <div class="faq-list" style="max-width: 800px; width: 100%;">
+                            <details class="faq-item">
+                <summary>
+                  <h3>Intervenez-vous en dehors de Paris&nbsp;?</h3>
+                  <span class="chevron">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                  </span>
+                </summary>
+                <p>Oui, nous intervenons dans tout Paris intra-muros ainsi que dans la petite couronne (92, 93, 94). Pour des projets importants, nous pouvons également nous déplacer dans la grande couronne.</p>
+              </details>
+                            <details class="faq-item">
+                <summary>
+                  <h3>Fournissez-vous les matériaux&nbsp;?</h3>
+                  <span class="chevron">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                  </span>
+                </summary>
+                <p>Nous pouvons vous fournir la totalité des matériaux de construction (placoplâtre, enduits, câbles...) ainsi que les finitions (carrelage, parquet, sanitaires) via nos fournisseurs partenaires, ou travailler avec les matériaux que vous avez achetés.</p>
+              </details>
+                            <details class="faq-item">
+                <summary>
+                  <h3>Combien de temps dure en moyenne une rénovation&nbsp;?</h3>
+                  <span class="chevron">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                  </span>
+                </summary>
+                <p>Cela dépend de la surface et de la complexité. Une rénovation de salle de bain prend environ 2 à 3 semaines. Pour une rénovation complète d'un appartement de 50m², comptez en moyenne 6 à 8 semaines.</p>
+              </details>
+                            <details class="faq-item">
+                <summary>
+                  <h3>Proposez-vous une garantie sur vos travaux&nbsp;?</h3>
+                  <span class="chevron">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                  </span>
+                </summary>
+                <p>Oui, tous nos chantiers sont couverts par notre assurance décennale AXA. Cela garantit la solidité de l'ouvrage et vous protège pendant 10 ans après la réception des travaux.</p>
+              </details>
+                            <details class="faq-item">
+                <summary>
+                  <h3>Faites-vous appel à des sous-traitants&nbsp;?</h3>
+                  <span class="chevron">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                  </span>
+                </summary>
+                <p>Non, PragmaBAT dispose de ses propres équipes qualifiées. Nous coordonnons nous-mêmes l'ensemble des corps de métier (plomberie, électricité, menuiserie, peinture) pour vous garantir un résultat optimal et le respect des délais.</p>
+              </details>
+                            <details class="faq-item">
+                <summary>
+                  <h3>Comment se passe le paiement des travaux&nbsp;?</h3>
+                  <span class="chevron">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                  </span>
+                </summary>
+                <p>Nous demandons généralement un acompte de 30% à la signature du devis pour bloquer la date et commander les matériaux. Le reste est échelonné selon l'avancement du chantier, avec un dernier versement à la réception finale.</p>
+              </details>
+                            <details class="faq-item">
+                <summary>
+                  <h3>Accompagnez-vous vos clients dans les démarches&nbsp;?</h3>
+                  <span class="chevron">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                  </span>
+                </summary>
+                <p>Oui. Si votre projet nécessite une déclaration préalable de travaux (comme la modification d'un mur porteur), nous pouvons vous accompagner dans la constitution de votre dossier auprès de la copropriété ou de la mairie.</p>
+              </details>
+            </div>
         </section>
 
         <section class="content-section contact-section" id="contact">
           <div>
             <div class="section-kicker">Contact</div>
-            <h2>Une question ou un devis gratuit ?</h2>
+            <h2>Une question ou un devis gratuit&nbsp;?</h2>
           </div>
           <form class="quote-form" id="devis-form">
             <label>
@@ -277,9 +436,12 @@
             <p>6 rue Charles Graindorge<br />93170 Bagnolet, France</p>
           </div>
         </section>
+        <footer style="padding: 48px; text-align: center; border-top: .5px solid rgba(200, 197, 188, .5); margin-top: auto;">
+          <p style="font-size: 12px; color: #7A7870; letter-spacing: 0.05em; text-transform: uppercase;">© 2026 PragmaBAT. Tous droits réservés.</p>
+        </footer>
       </div>
     </div>
 
-    <script src="script.js"></script>
+    <script src="js/script.js"></script>
   </body>
 </html>
